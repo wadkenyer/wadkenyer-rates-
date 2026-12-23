@@ -1,10 +1,10 @@
 {
-  "usd_to_sdg": 12877,
+  "usd_to_sdg": 13277,
   "usd_to_sdg_official": 5500,
   "parallel_range_low": 12000,
-  "parallel_range_high": 12900,
+  "parallel_range_high": 13500,
   "source": "wadkenyer.com",
-  "last_updated": "2026-12-19 00:26",
+  "last_updated": "2026-12-23 00:26",
   "gold_gram_price": 1289365,
-  "previous_usd_to_sdg": 12065
+  "previous_usd_to_sdg": 12877
 }
